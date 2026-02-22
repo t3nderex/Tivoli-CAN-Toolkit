@@ -1,0 +1,123 @@
+{
+    "vehicle": "SsangYong Tivoli (2016)",
+    "bus": "P-CAN (Powertrain)",
+    "baudrate": 500000,
+    "signals": [
+        {
+            "name": "RPM",
+            "can_id": "0x312",
+            "byte_start": 4,
+            "byte_lebgth": 2,
+            "endian": "big",
+            "scale": 0.25,
+            "offset": 0,
+            "unit": "rpm",
+            "comment": "Engine Speed"
+        },
+        {
+            "name": "Vehicle_Speed",
+            "can_id": "0x200",
+            "byte_start": 4,
+            "byte_lebgth": 2,
+            "endian": "big",
+            "scale": 0.05,
+            "offset": 0,
+            "unit": "km/h",
+            "comment": "Cluster Display Speed"
+        },
+        {
+            "name": "Accelerator_Pos",
+            "can_id": "0x212",
+            "byte_start": 5,
+            "byte_lebgth": 1,
+            "endian": "message",
+            "scale": 1,
+            "offset": 0,
+            "unit": "%",
+            "comment": "Pedal Press Amount (Raw 0-255)"
+        },
+        {
+            "name": "Brake_Pressure",
+            "can_id": "0x331",
+            "byte_start": 4,
+            "byte_lebgth": 1,
+            "endian": "message",
+            "scale": 1,
+            "offset": -15,
+            "unit": "bar",
+            "comment": "Hydraulic Brake Pressure, Offset calibrated to 15"
+        },
+        {
+            "name": "Steering_Angle",
+            "can_id": "0x21A",
+            "byte_start": 0,
+            "byte_lebgth": 2,
+            "endian": "little",
+            "scale": 0.1,
+            "offset": 0,
+            "unit": "deg",
+            "comment": "SAS Angle (Signed 16-bit)"
+        },
+        {
+            "name": "Gear_Position",
+            "can_id": "0x418",
+            "byte_start": 0,
+            "byte_lebgth": 1,
+            "endian": "message",
+            "scale": 1,
+            "offset": 0,
+            "unit": "enum",
+            "values": {
+                "0x50": "P",
+                "0x52": "R",
+                "0x4E": "N",
+                "0x44": "D",
+                "0x31": "M"
+            },
+            "comment": "Transmission Gear Status"
+        },
+        {
+            "name": "Coolant_Temp",
+            "can_id": "0x608",
+            "byte_start": 0,
+            "byte_lebgth": 1,
+            "endian": "message",
+            "scale": 1,
+            "offset": -40,
+            "unit": "C",
+            "comment": "Engine Coolant Temperature"
+        },
+        {
+            "name": "Parking_Brake",
+            "can_id": "0x409",
+            "byte_start": 0,
+            "bit": 0,
+            "comment": "EPB Status (ON=1, OFF=0)"
+        },
+        {
+            "name": "Driver_Door_Open",
+            "can_id": "0x511",
+            "byte_start": 0,
+            "bit": 0,
+            "comment": "Door Open Status"
+        },
+        {
+            "name": "Driver_Seatbelt_On",
+            "can_id": "0x511",
+            "byte_start": 1,
+            "bit": 6,
+            "comment": "Driver Seatbelt Fastened"
+        },
+        {
+            "name": "Cruise_Control_Ready",
+            "can_id": "0x210",
+            "byte_start": 5,
+            "unit": "enum",
+            "values": {
+                "0x21": "READY",
+                "0x00": "OFF"
+            },
+            "comment": "Cruise Control System State"
+        }
+    ]
+}
