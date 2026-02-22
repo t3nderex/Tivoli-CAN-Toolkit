@@ -12,7 +12,8 @@
             "scale": 0.25,
             "offset": 0,
             "unit": "rpm",
-            "comment": "Engine Speed"
+            "comment": "Engine Speed",
+            "status": "Verified"
         },
         {
             "name": "Vehicle_Speed",
@@ -23,7 +24,8 @@
             "scale": 0.05,
             "offset": 0,
             "unit": "km/h",
-            "comment": "Cluster Display Speed"
+            "comment": "Cluster Display Speed",
+            "status": "Verified"
         },
         {
             "name": "Accelerator_Pos",
@@ -34,7 +36,8 @@
             "scale": 1,
             "offset": 0,
             "unit": "%",
-            "comment": "Pedal Press Amount (Raw 0-255)"
+            "comment": "Pedal Press Amount (Raw 0-255)",
+            "status": "Unverified (Estimated Scale)"
         },
         {
             "name": "Brake_Pressure",
@@ -45,7 +48,8 @@
             "scale": 1,
             "offset": -15,
             "unit": "bar",
-            "comment": "Hydraulic Brake Pressure, Offset calibrated to 15"
+            "comment": "Hydraulic Brake Pressure, Offset calibrated to 15",
+            "status": "Unverified (Estimated Offset)"
         },
         {
             "name": "Steering_Angle",
@@ -56,7 +60,8 @@
             "scale": 0.1,
             "offset": 0,
             "unit": "deg",
-            "comment": "SAS Angle (Signed 16-bit)"
+            "comment": "SAS Angle (Signed 16-bit)",
+            "status": "Verified"
         },
         {
             "name": "Gear_Position",
@@ -74,7 +79,8 @@
                 "0x44": "D",
                 "0x31": "M"
             },
-            "comment": "Transmission Gear Status"
+            "comment": "Transmission Gear Status",
+            "status": "Verified (Tested)"
         },
         {
             "name": "Coolant_Temp",
@@ -85,28 +91,32 @@
             "scale": 1,
             "offset": -40,
             "unit": "C",
-            "comment": "Engine Coolant Temperature"
+            "comment": "Engine Coolant Temperature",
+            "status": "Verified"
         },
         {
             "name": "Parking_Brake",
             "can_id": "0x409",
             "byte_start": 0,
             "bit": 0,
-            "comment": "EPB Status (ON=1, OFF=0)"
+            "comment": "EPB Status (ON=1, OFF=0)",
+            "status": "Verified"
         },
         {
             "name": "Driver_Door_Open",
             "can_id": "0x511",
             "byte_start": 0,
             "bit": 0,
-            "comment": "Door Open Status"
+            "comment": "Door Open Status",
+            "status": "Verified"
         },
         {
             "name": "Driver_Seatbelt_On",
             "can_id": "0x511",
             "byte_start": 1,
-            "bit": 6,
-            "comment": "Driver Seatbelt Fastened"
+            "bit": 2,
+            "comment": "Driver Seatbelt Fastened (Value: 0x04)",
+            "status": "Verified (Bit 2)"
         },
         {
             "name": "Cruise_Control_Ready",
@@ -117,7 +127,8 @@
                 "0x21": "READY",
                 "0x00": "OFF"
             },
-            "comment": "Cruise Control System State"
+            "comment": "Cruise Control System State",
+            "status": "Unverified (Only ON/OFF check)"
         }
     ]
 }

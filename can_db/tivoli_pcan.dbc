@@ -62,7 +62,7 @@ BO_ 1033 EPB_Status_409: 8 EPB
 
 BO_ 1297 BCM_Door_511: 8 BCM
  SG_ Driver_Door_Open : 0|1@1+ (1,0) [0|1] "-" Vector__XXX
- SG_ Driver_Seatbelt : 14|1@1+ (1,0) [0|1] "-" Vector__XXX
+ SG_ Driver_Seatbelt : 10|1@1+ (1,0) [0|1] "-" Vector__XXX
 
 BO_ 528 ACC_Cruise_210: 8 ACC
  SG_ Cruise_Control_Ready : 40|8@1+ (1,0) [0|255] "-" Vector__XXX
@@ -73,11 +73,11 @@ CM_ SG_ 512 Vehicle_Speed "Cluster Display Speed";
 CM_ SG_ 530 Accel_Pedal_Pos "Accelerator Pedal Position";
 CM_ SG_ 817 Brake_Pressure "Master Cylinder Pressure (Offset -15)";
 CM_ SG_ 538 Steering_Angle "Steering Angle Sensor (Intel/Little Endian)";
-CM_ SG_ 1048 Gear_Position "Transmission Gear Selector";
+CM_ SG_ 1048 Gear_Position "Transmission Gear Selector (Verified)";
 CM_ SG_ 1544 Coolant_Temp "Engine Coolant Temperature";
 CM_ SG_ 1033 Parking_Brake_Active "Electric Parking Brake Status";
-CM_ SG_ 1297 Driver_Door_Open "Driver Door Open Switch";
-CM_ SG_ 1297 Driver_Seatbelt "Driver Seatbelt Switch";
+CM_ SG_ 1297 Driver_Door_Open "Driver Door Open Switch (Verified)";
+CM_ SG_ 1297 Driver_Seatbelt "Driver Seatbelt Switch (Verified Seatbelt)";
 CM_ SG_ 528 Cruise_Control_Ready "Cruise Control System State";
 
 VAL_ 1048 Gear_Position 80 "P" 82 "R" 78 "N" 68 "D" 49 "M";
